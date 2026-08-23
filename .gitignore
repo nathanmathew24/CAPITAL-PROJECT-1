@@ -1,0 +1,31 @@
+# dependencies — reinstalled from requirements.txt / package-lock.json
+node_modules/
+.venv/
+venv/
+
+# python bytecode
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# build output
+dist/
+build/
+*.tsbuildinfo
+
+# local env / secrets — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# claude local settings (keep .claude/skills and .claude/launch.json shared)
+.claude/settings.local.json

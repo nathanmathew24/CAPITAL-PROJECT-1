@@ -1,0 +1,72 @@
+[
+  {
+    "case_id": "18492",
+    "customer_id": "C1024",
+    "case_type": "kyc_document_issue",
+    "subject": "Identity document requires review",
+    "description": "Automated KYC refresh flagged the customer's identity document during periodic review. Customer has not responded to the initial system notification.",
+    "created_at": "2026-08-18T09:14:00Z",
+    "status": "open",
+    "assigned_team": "kyc_operations"
+  },
+  {
+    "case_id": "18493",
+    "customer_id": "C1025",
+    "case_type": "proof_of_address",
+    "subject": "Proof of address missing after account update",
+    "description": "Customer updated their residential address. No supporting proof of address document has been supplied for the new address.",
+    "created_at": "2026-08-19T11:02:00Z",
+    "status": "open",
+    "assigned_team": "kyc_operations"
+  },
+  {
+    "case_id": "18494",
+    "customer_id": "C1026",
+    "case_type": "enhanced_due_diligence",
+    "subject": "EDD review triggered by risk rating change",
+    "description": "Customer risk level was raised to high following a periodic screening update. Enhanced due diligence documentation is required before restrictions can be lifted.",
+    "created_at": "2026-08-17T15:38:00Z",
+    "status": "in_progress",
+    "assigned_team": "kyc_operations"
+  },
+  {
+    "case_id": "18495",
+    "customer_id": "C1027",
+    "case_type": "withdrawal_query",
+    "subject": "Customer asking why withdrawal is delayed",
+    "description": "Customer submitted a withdrawal request and is asking for an update. No compliance hold is recorded on the account.",
+    "created_at": "2026-08-20T08:47:00Z",
+    "status": "open",
+    "assigned_team": "customer_operations"
+  },
+  {
+    "case_id": "18496",
+    "customer_id": "C1028",
+    "case_type": "kyc_document_issue",
+    "subject": "Onboarding verification incomplete",
+    "description": "New account is pending verification. Identity document was uploaded but proof of address has not been received.",
+    "created_at": "2026-08-20T13:25:00Z",
+    "status": "open",
+    "assigned_team": "kyc_operations"
+  },
+  {
+    "case_id": "18497",
+    "customer_id": "C1024",
+    "case_type": "general_query",
+    "subject": "Question about platform fees",
+    "description": "Customer asked for clarification on overnight financing charges.",
+    "created_at": "2026-06-02T10:11:00Z",
+    "status": "closed",
+    "assigned_team": "customer_operations"
+  },
+  {
+    "case_id": "18498",
+    "customer_id": "C1029",
+    "case_type": "account_closure",
+    "subject": "Closure confirmation requested",
+    "description": "Customer requested written confirmation that their account has been fully closed and data retention terms applied.",
+    "created_at": "2026-08-15T16:04:00Z",
+    "status": "open",
+    "assigned_team": "customer_operations"
+  }
+]

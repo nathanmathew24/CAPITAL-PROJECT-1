@@ -1,0 +1,76 @@
+/* Operations Copilot — "Oxblood & Champagne".
+   Deep wine ground, warm apricot accent, Oxanium throughout.
+   Every text colour computed against --bg; ratios noted inline. */
+
+:root {
+  /* surfaces */
+  --bg: #1e1418;
+  --surface: #2a1d22;
+  --surface-2: #33232a;
+  --surface-sunken: #150e11;
+  --accent-tint: #33222a; /* selected row wash — text stays 11.75:1 */
+
+  /* text */
+  --text: #efe2d2; /* 14.10:1 */
+  --muted: #b39c93; /* 6.93:1 */
+
+  /* semantic — muted to match the palette, all pass AA on --bg.
+     Error is kept the most saturated of the three: a failed action must
+     still catch the eye faster than anything else on screen. */
+  --accent: #e0a87e; /* 8.62:1 */
+  --accent-dim: #c08e68; /* 6.26:1 — hover borders */
+  --success: #9bbf8a; /* 8.74:1 */
+  --warning: #e3c06a; /* 10.28:1 */
+  --error: #e08b84; /* 7.01:1 */
+
+  /* tinted state washes */
+  --success-bg: #1e2c1b;
+  --warning-bg: #382b14;
+  --error-bg: #3a1e1e;
+
+  /* lines */
+  --line: #3c2b31; /* hairlines */
+  --line-2: #4c373e;
+  --line-strong: #7e6168; /* 3.25:1 — interactive outlines, WCAG 1.4.11 */
+
+  /* type — Oxanium runs the whole interface. Hierarchy comes from weight,
+     size and letter-spacing rather than from a second family. */
+  --font-display: "Oxanium", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "Oxanium", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Oxanium", ui-monospace, Consolas, monospace;
+
+  --t-display: clamp(30px, 4.4vw, 50px);
+  --t-h2: 15px;
+  --t-body: 14px;
+  --t-small: 12.5px;
+  --t-micro: 11px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 350ms;
+  --radius: 4px;
+  --header-h: 56px;
+  --glow: 0 0 0 1px rgba(224, 168, 126, 0.35),
+    0 8px 30px -12px rgba(224, 168, 126, 0.45);
+}
+
+/* Oxanium's figures are proportional by default; case IDs, timestamps and
+   expiry dates sit in columns, so force tabular figures everywhere data
+   is meant to line up. */
+.mono,
+.doc-table,
+.audit,
+.metric__v,
+.pipeline__detail {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

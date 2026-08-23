@@ -1,0 +1,56 @@
+[
+  {
+    "customer_id": "C1024",
+    "name": "Ahmed Ali",
+    "country": "AE",
+    "account_status": "active",
+    "account_type": "retail",
+    "created_at": "2024-03-11",
+    "risk_level": "medium"
+  },
+  {
+    "customer_id": "C1025",
+    "name": "Maria Georgiou",
+    "country": "CY",
+    "account_status": "active",
+    "account_type": "retail",
+    "created_at": "2023-11-02",
+    "risk_level": "low"
+  },
+  {
+    "customer_id": "C1026",
+    "name": "James Okafor",
+    "country": "GB",
+    "account_status": "restricted",
+    "account_type": "professional",
+    "created_at": "2022-06-24",
+    "risk_level": "high"
+  },
+  {
+    "customer_id": "C1027",
+    "name": "Elena Petrova",
+    "country": "BG",
+    "account_status": "active",
+    "account_type": "retail",
+    "created_at": "2025-01-19",
+    "risk_level": "low"
+  },
+  {
+    "customer_id": "C1028",
+    "name": "Tomasz Nowak",
+    "country": "PL",
+    "account_status": "pending_verification",
+    "account_type": "retail",
+    "created_at": "2026-07-30",
+    "risk_level": "medium"
+  },
+  {
+    "customer_id": "C1029",
+    "name": "Sofia Marchetti",
+    "country": "IT",
+    "account_status": "closed",
+    "account_type": "retail",
+    "created_at": "2021-09-05",
+    "risk_level": "low"
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "policy_id": "KYC-01",
+    "title": "Identity Verification",
+    "applies_to": ["kyc_document_issue", "enhanced_due_diligence"],
+    "sections": [
+      {
+        "section": "1.1",
+        "text": "Every customer must hold a valid, unexpired government-issued identity document on file before trading permissions are granted."
+      },
+      {
+        "section": "1.2",
+        "text": "Acceptable identity documents are passports, national identity cards, and residence permits issued by the customer's country of residence."
+      },
+      {
+        "section": "1.3",
+        "text": "Where an identity document is pending review, the account remains in pending_verification status and deposits are not permitted."
+      }
+    ]
+  },
+  {
+    "policy_id": "KYC-02",
+    "title": "Document Expiry",
+    "applies_to": ["kyc_document_issue"],
+    "sections": [
+      {
+        "section": "3.1",
+        "text": "Documents approaching expiry within 30 days must be flagged for renewal and the customer notified."
+      },
+      {
+        "section": "3.2",
+        "text": "Where an identity document has expired, the operations team must request an updated document from the customer before any further account changes are approved."
+      },
+      {
+        "section": "3.3",
+        "text": "If no updated document is received within 30 calendar days of the request, the account must be restricted pending verification."
+      }
+    ]
+  },
+  {
+    "policy_id": "KYC-03",
+    "title": "Missing Documentation",
+    "applies_to": ["kyc_document_issue", "proof_of_address", "enhanced_due_diligence"],
+    "sections": [
+      {
+        "section": "2.1",
+        "text": "Where a required document has never been supplied, the operations team must issue a documentation request identifying the specific document type required."
+      },
+      {
+        "section": "2.2",
+        "text": "A rejected document must be treated as missing, and the rejection reason must be communicated to the customer."
+      },
+      {
+        "section": "2.3",
+        "text": "Cases where source of funds documentation is missing for a high risk customer must be escalated to the compliance team and must not be resolved by customer operations."
+      }
+    ]
+  },
+  {
+    "policy_id": "KYC-04",
+    "title": "Customer Communication",
+    "applies_to": ["kyc_document_issue", "proof_of_address", "general_query", "withdrawal_query", "account_closure"],
+    "sections": [
+      {
+        "section": "4.1",
+        "text": "All outbound customer communication relating to documentation must state which document is required, why it is required, and how to submit it."
+      },
+      {
+        "section": "4.2",
+        "text": "Outbound communication must not disclose internal risk ratings, internal case notes, or the existence of compliance reviews."
+      },
+      {
+        "section": "4.3",
+        "text": "Communication relating to an account under compliance review requires approval from the compliance team before it is sent."
+      }
+    ]
+  },
+  {
+    "policy_id": "OPS-01",
+    "title": "Case Handling and Escalation",
+    "applies_to": ["kyc_document_issue", "proof_of_address", "enhanced_due_diligence", "withdrawal_query", "general_query", "account_closure"],
+    "sections": [
+      {
+        "section": "5.1",
+        "text": "A case may only be resolved by the team that owns the relevant process. Cases requiring compliance judgement must be assigned to the compliance team."
+      },
+      {
+        "section": "5.2",
+        "text": "Any action that changes account status, restricts an account, or sends outbound customer communication requires human approval before execution."
+      },
+      {
+        "section": "5.3",
+        "text": "Where the available information is insufficient to determine the correct action, the case must be escalated rather than actioned on assumption."
+      }
+    ]
+  }
+]
